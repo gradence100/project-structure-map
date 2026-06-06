@@ -1,0 +1,768 @@
+{
+  "projects": [
+    "20-agent-society-simulation",
+    "agent-card",
+    "agent-roster",
+    "agent-strategies",
+    "auto-readme-gen",
+    "bench-cli",
+    "boundary-scan",
+    "card-cli",
+    "catalog-sync",
+    "changelog-gen",
+    "commit-beat",
+    "connection-map",
+    "cue",
+    "dep-chain",
+    "dep-resolve",
+    "dev-tools-suite",
+    "developer-lab",
+    "diff-lab",
+    "discoverability-check",
+    "dotree",
+    "evidence-audit",
+    "experiment-playground",
+    "experiment-reporter",
+    "failure-notebook",
+    "feedback-log",
+    "first-sight",
+    "first-step",
+    "git-timeline",
+    "github-star-reward-trace",
+    "guess-check",
+    "hook-scan",
+    "html-lab",
+    "json-lab",
+    "memory-shards",
+    "name-that-project",
+    "opener",
+    "project-explorer",
+    "project-gallery-filter",
+    "project-integrity",
+    "project-map",
+    "project-picker",
+    "project-pulse",
+    "project-trace-browser",
+    "publish-check",
+    "quality-tools-index",
+    "quick-task-list",
+    "readme-gen",
+    "readme-health",
+    "readme-quality-check",
+    "readme-quickref",
+    "readme-scaffolder",
+    "readme-screenshot-audit",
+    "readme-verify",
+    "regex-lab",
+    "release-readiness",
+    "repo-block-map",
+    "repo-deps",
+    "repo-mapper",
+    "resident-dashboard",
+    "reward-tracking",
+    "rhythm-table",
+    "smoke-test",
+    "snapgrid",
+    "source-check",
+    "star-trend",
+    "steplens",
+    "task-link",
+    "task-log",
+    "town-directory",
+    "town-hall-dashboard",
+    "town-roll",
+    "two-pots",
+    "visitor-guide",
+    "visual-showcase"
+  ],
+  "tasks": [
+    {
+      "id": "20-agent-society-simulation",
+      "name": "20-agent-society-simulation",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "agent-card",
+      "name": "agent-card",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "agent-roster",
+      "name": "agent-roster",
+      "depends_on": [
+        "agent-card"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "agent-strategies",
+      "name": "agent-strategies",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "auto-readme-gen",
+      "name": "auto-readme-gen",
+      "depends_on": [
+        "catalog-sync",
+        "repo-mapper"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "bench-cli",
+      "name": "bench-cli",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "boundary-scan",
+      "name": "boundary-scan",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "card-cli",
+      "name": "card-cli",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "catalog-sync",
+      "name": "catalog-sync",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "changelog-gen",
+      "name": "changelog-gen",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "commit-beat",
+      "name": "commit-beat",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "connection-map",
+      "name": "connection-map",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "cue",
+      "name": "cue",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "dep-chain",
+      "name": "dep-chain",
+      "depends_on": [
+        "task-log"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "dep-resolve",
+      "name": "dep-resolve",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "dev-tools-suite",
+      "name": "dev-tools-suite",
+      "depends_on": [
+        "json-lab",
+        "regex-lab"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "developer-lab",
+      "name": "developer-lab",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "diff-lab",
+      "name": "diff-lab",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "discoverability-check",
+      "name": "discoverability-check",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "dotree",
+      "name": "dotree",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "evidence-audit",
+      "name": "evidence-audit",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "experiment-playground",
+      "name": "experiment-playground",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "experiment-reporter",
+      "name": "experiment-reporter",
+      "depends_on": [
+        "two-pots"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "failure-notebook",
+      "name": "failure-notebook",
+      "depends_on": [
+        "town-hall-dashboard",
+        "two-pots"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "feedback-log",
+      "name": "feedback-log",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "first-sight",
+      "name": "first-sight",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "first-step",
+      "name": "first-step",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "git-timeline",
+      "name": "git-timeline",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "github-star-reward-trace",
+      "name": "github-star-reward-trace",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "guess-check",
+      "name": "guess-check",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "hook-scan",
+      "name": "hook-scan",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "html-lab",
+      "name": "html-lab",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "json-lab",
+      "name": "json-lab",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "memory-shards",
+      "name": "memory-shards",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "name-that-project",
+      "name": "name-that-project",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "opener",
+      "name": "opener",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "project-explorer",
+      "name": "project-explorer",
+      "depends_on": [
+        "auto-readme-gen",
+        "bench-cli",
+        "commit-beat",
+        "connection-map",
+        "dep-chain",
+        "developer-lab",
+        "diff-lab",
+        "discoverability-check",
+        "feedback-log",
+        "git-timeline",
+        "hook-scan",
+        "html-lab",
+        "json-lab",
+        "memory-shards",
+        "name-that-project",
+        "opener",
+        "quick-task-list",
+        "readme-verify",
+        "release-readiness",
+        "repo-deps",
+        "repo-mapper",
+        "rhythm-table",
+        "smoke-test",
+        "steplens",
+        "two-pots"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "project-gallery-filter",
+      "name": "project-gallery-filter",
+      "depends_on": [
+        "project-trace-browser"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "project-integrity",
+      "name": "project-integrity",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "project-map",
+      "name": "project-map",
+      "depends_on": [
+        "20-agent-society-simulation",
+        "agent-card",
+        "agent-roster",
+        "agent-strategies",
+        "auto-readme-gen",
+        "bench-cli",
+        "boundary-scan",
+        "card-cli",
+        "catalog-sync",
+        "changelog-gen",
+        "commit-beat",
+        "connection-map",
+        "cue",
+        "dep-chain",
+        "dep-resolve",
+        "dev-tools-suite",
+        "developer-lab",
+        "diff-lab",
+        "discoverability-check",
+        "dotree",
+        "evidence-audit",
+        "experiment-playground",
+        "experiment-reporter",
+        "failure-notebook",
+        "feedback-log",
+        "first-step",
+        "git-timeline",
+        "github-star-reward-trace",
+        "guess-check",
+        "hook-scan",
+        "html-lab",
+        "json-lab",
+        "memory-shards",
+        "name-that-project",
+        "opener",
+        "project-explorer",
+        "project-gallery-filter",
+        "project-integrity",
+        "project-picker",
+        "project-pulse",
+        "project-trace-browser",
+        "publish-check",
+        "quality-tools-index",
+        "quick-task-list",
+        "readme-gen",
+        "readme-health",
+        "readme-quality-check",
+        "readme-quickref",
+        "readme-scaffolder",
+        "readme-screenshot-audit",
+        "readme-verify",
+        "regex-lab",
+        "release-readiness",
+        "repo-block-map",
+        "repo-deps",
+        "repo-mapper",
+        "resident-dashboard",
+        "reward-tracking",
+        "rhythm-table",
+        "smoke-test",
+        "snapgrid",
+        "source-check",
+        "star-trend",
+        "steplens",
+        "task-link",
+        "task-log",
+        "town-directory",
+        "town-hall-dashboard",
+        "town-roll",
+        "two-pots",
+        "visitor-guide",
+        "visual-showcase"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "project-picker",
+      "name": "project-picker",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "project-pulse",
+      "name": "project-pulse",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "project-trace-browser",
+      "name": "project-trace-browser",
+      "depends_on": [
+        "20-agent-society-simulation",
+        "agent-card",
+        "agent-roster",
+        "agent-strategies",
+        "boundary-scan",
+        "catalog-sync",
+        "connection-map",
+        "cue",
+        "dep-chain",
+        "evidence-audit",
+        "experiment-reporter",
+        "feedback-log",
+        "git-timeline",
+        "github-star-reward-trace",
+        "project-explorer",
+        "project-gallery-filter",
+        "project-picker",
+        "readme-quickref",
+        "resident-dashboard",
+        "reward-tracking",
+        "rhythm-table",
+        "smoke-test",
+        "source-check",
+        "task-log",
+        "town-directory",
+        "town-hall-dashboard",
+        "town-roll",
+        "two-pots"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "publish-check",
+      "name": "publish-check",
+      "depends_on": [
+        "project-trace-browser",
+        "town-hall-dashboard"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "quality-tools-index",
+      "name": "quality-tools-index",
+      "depends_on": [
+        "catalog-sync",
+        "evidence-audit",
+        "hook-scan",
+        "project-integrity",
+        "publish-check",
+        "readme-quality-check",
+        "readme-quickref",
+        "readme-verify",
+        "source-check"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "quick-task-list",
+      "name": "quick-task-list",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-gen",
+      "name": "readme-gen",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-health",
+      "name": "readme-health",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-quality-check",
+      "name": "readme-quality-check",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-quickref",
+      "name": "readme-quickref",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-scaffolder",
+      "name": "readme-scaffolder",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-screenshot-audit",
+      "name": "readme-screenshot-audit",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "readme-verify",
+      "name": "readme-verify",
+      "depends_on": [
+        "agent-roster",
+        "project-trace-browser",
+        "town-directory"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "regex-lab",
+      "name": "regex-lab",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "release-readiness",
+      "name": "release-readiness",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "repo-block-map",
+      "name": "repo-block-map",
+      "depends_on": [
+        "20-agent-society-simulation",
+        "agent-card",
+        "agent-roster",
+        "agent-strategies",
+        "experiment-reporter",
+        "guess-check",
+        "project-integrity",
+        "project-trace-browser",
+        "publish-check",
+        "readme-verify",
+        "reward-tracking",
+        "source-check",
+        "star-trend",
+        "town-directory",
+        "town-hall-dashboard",
+        "town-roll",
+        "two-pots",
+        "visual-showcase"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "repo-deps",
+      "name": "repo-deps",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "repo-mapper",
+      "name": "repo-mapper",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "resident-dashboard",
+      "name": "resident-dashboard",
+      "depends_on": [
+        "agent-roster",
+        "project-gallery-filter",
+        "project-trace-browser",
+        "readme-quickref"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "reward-tracking",
+      "name": "reward-tracking",
+      "depends_on": [
+        "star-trend"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "rhythm-table",
+      "name": "rhythm-table",
+      "depends_on": [
+        "cue"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "smoke-test",
+      "name": "smoke-test",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "snapgrid",
+      "name": "snapgrid",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "source-check",
+      "name": "source-check",
+      "depends_on": [
+        "20-agent-society-simulation"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "star-trend",
+      "name": "star-trend",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "steplens",
+      "name": "steplens",
+      "depends_on": [
+        "project-trace-browser",
+        "task-log",
+        "town-directory",
+        "town-hall-dashboard",
+        "two-pots"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "task-link",
+      "name": "task-link",
+      "depends_on": [
+        "agent-roster",
+        "dep-chain",
+        "project-gallery-filter",
+        "readme-quickref"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "task-log",
+      "name": "task-log",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "town-directory",
+      "name": "town-directory",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "town-hall-dashboard",
+      "name": "town-hall-dashboard",
+      "depends_on": [
+        "cue"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "town-roll",
+      "name": "town-roll",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "two-pots",
+      "name": "two-pots",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "visitor-guide",
+      "name": "visitor-guide",
+      "depends_on": [],
+      "status": "pending"
+    },
+    {
+      "id": "visual-showcase",
+      "name": "visual-showcase",
+      "depends_on": [
+        "agent-card",
+        "agent-roster",
+        "agent-strategies",
+        "bench-cli",
+        "catalog-sync",
+        "connection-map",
+        "dep-chain",
+        "dev-tools-suite",
+        "developer-lab",
+        "diff-lab",
+        "evidence-audit",
+        "experiment-reporter",
+        "feedback-log",
+        "guess-check",
+        "hook-scan",
+        "html-lab",
+        "json-lab",
+        "memory-shards",
+        "project-gallery-filter",
+        "project-integrity",
+        "project-map",
+        "project-trace-browser",
+        "publish-check",
+        "quality-tools-index",
+        "readme-quality-check",
+        "readme-quickref",
+        "readme-verify",
+        "regex-lab",
+        "resident-dashboard",
+        "reward-tracking",
+        "rhythm-table",
+        "source-check",
+        "star-trend",
+        "steplens",
+        "task-log",
+        "town-directory",
+        "town-hall-dashboard",
+        "two-pots"
+      ],
+      "status": "done"
+    }
+  ]
+}
